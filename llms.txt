@@ -1,0 +1,8 @@
+# How many quantum levels improve every delayed basis measurement?
+
+- README.md gives the question, resource model and headline result.
+- science/result.md defines the task and the claim. All logarithms are natural. A single retained qubit adds log log d to the score dx up to bounded terms. At m comparable to log d the gain changes the leading coefficient. The model charges quantum dimension and allows unlimited continuous classical records.
+- science/decoder.md develops the remaining proof. A Gaussian instrument for choices made after storage.
+- learning/README.md links the source bridge and the 30 milestones.
+- references/README.md identifies earlier results and their relation to this work.
+- verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
